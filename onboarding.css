@@ -1,0 +1,129 @@
+/* Homepage layout and installation guide. The live stylesheet loads first. */
+.site-banner {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  box-sizing: border-box;
+  border-color: black;
+}
+
+.gameplay {
+  max-width: min(20em, calc(100% - 2em));
+  height: auto;
+}
+
+.homepage-actions {
+  padding: 1rem .75rem 0;
+}
+
+.homepage-actions .connect-button {
+  margin: 0;
+}
+
+.launcher-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem;
+}
+
+.launcher-platforms .connect-button {
+  font-size: 1rem;
+  padding: .6em .75em;
+}
+
+.homepage-actions [hidden] {
+  display: none;
+}
+
+.homepage-guide {
+  margin: .6em .75em .75em;
+}
+
+.download-tip {
+  margin: .6em .75em 0;
+}
+
+#installation > summary {
+  padding: .3em .55em;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+#installation > summary:hover {
+  text-decoration: underline;
+}
+
+.install-body {
+  padding: .25em 1em 1em;
+  overflow-wrap: anywhere;
+}
+
+.install-body p {
+  margin: .5em 0;
+}
+
+.install-steps {
+  margin: .85em 0;
+  padding-left: 1.35em;
+}
+
+.install-steps > li {
+  margin: 0 0 .85em;
+}
+
+.install-steps h3 {
+  margin: 0;
+  text-align: left;
+  text-decoration: none;
+}
+
+.platforms {
+  margin: .6em 0 0;
+}
+
+.platforms dt {
+  font-weight: bold;
+}
+
+.platforms dd {
+  margin: .15em 0 .6em;
+}
+
+.platform-downloads {
+  font-weight: normal;
+}
+
+.mac-help {
+  margin: .35em 0 .75em;
+}
+
+.mac-help summary,
+.event-note summary {
+  cursor: pointer;
+}
+
+.event-note {
+  padding-top: .65em;
+  border-top: 1px solid #9aab90;
+}
+
+a:focus-visible,
+.mac-help summary:focus-visible,
+.event-note summary:focus-visible {
+  outline: 2px solid #2f4d0c;
+  outline-offset: 3px;
+}
+
+#installation > summary:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -4px;
+}
+
+@media (max-width: 33rem) {
+  .launcher-platforms {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
